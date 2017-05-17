@@ -36,3 +36,15 @@ iex> {:ok, coord} = Agent.start_link(fn -> %Coordinate{} end)
 This will create a new variable `coord` ONLY IF the agent was successful. :100:
 
 #### start_link/4
+
+### Read/Update Agent's State
+#### `Agent.get/3` `Agent.update/3`
+- the agent PID
+- an anonymous function to manipulate the state
+- an optional timeout value which defaults to 5000 ms.
+#### `Agent.get/5`
+- Agent PID
+- Module name
+- function name
+- arguments
+- optional timeout value which defaults to 5000 ms.
