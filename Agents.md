@@ -15,3 +15,8 @@ Cool, but what is it made of? They are abstraction of `GenServer` which is somet
 ## How Agents
 
 Before you create an agent, you need to determine if you'd like to link them to another process or not. (Linking to a process means if the parent process crashes, it's child processes will also crash. Neat-o :100:)
+
+### Linking Agents
+#### start_link/2
+` Agent.start_link(fn -> %Coordinate{} end)`
+#### start_link/4
