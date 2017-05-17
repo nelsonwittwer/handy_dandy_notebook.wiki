@@ -18,5 +18,21 @@ Before you create an agent, you need to determine if you'd like to link them to 
 
 ### Linking Agents
 #### start_link/2
+This takes an anonymous function to set the state and an optional list of options.
 ` Agent.start_link(fn -> %Coordinate{} end)`
+
+This sucker could return three different return values depending on how it was ran.
+
+1. `{:ok, pid} ` - success
+2. `{:error, :already_started, pid} - when the agent PID already exists
+3. `{:error, reason}` - Cannot be started for reasons
+
+Pattern matching FTW
+
+```elixir
+iex> {:ok, coord} = Agent.start_link(fn -> %Coordinate{} end)
+```
+
+This will create a new variable `coord` ONLY IF the agent was successful. :100:
+
 #### start_link/4
