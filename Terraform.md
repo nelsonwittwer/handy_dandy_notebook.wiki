@@ -41,3 +41,6 @@ resource "aws_instance" "instance1" {
 ```
 ${var.amis["us-east-1"]}
 ```
+
+## Examples
+[This is an AWS authored example for a multi-tier complex app](https://github.com/awslabs/apn-blog/tree/master/terraform_demo)
