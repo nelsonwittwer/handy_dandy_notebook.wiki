@@ -37,3 +37,7 @@ resource "aws_instance" "instance1" {
   instance_type   = "t2.micro"
 }
 ```
+
+```
+${var.amis["us-east-1"]}
+```
