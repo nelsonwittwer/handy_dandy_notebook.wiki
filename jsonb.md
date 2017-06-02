@@ -4,6 +4,7 @@
 ## Indexing
 Since we are searching on objects vs your normal primitive data types, GIN is the preferred index type.
 - [JSONB Example with index](https://blog.2ndquadrant.com/jsonb-type-performance-postgresql-9-4/)
+- [Index Comparisons](https://robots.thoughtbot.com/postgres-index-types)
 
 ## Operators and Functions
 
@@ -16,4 +17,3 @@ scope(:by_json_containment, ->(column, hash) { where("\"#{column}\" <@ ?", hash.
 ```
 
 This scope looks for a `jsonb` column that has a particular json hash and returns it if found.
-
