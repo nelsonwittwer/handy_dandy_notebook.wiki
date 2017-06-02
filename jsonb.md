@@ -7,7 +7,7 @@ Since we are searching on objects vs your normal primitive data types, GIN is th
 
 ## Operators and Functions
 
-###[Documentation](https://www.postgresql.org/docs/9.5/static/functions-json.html)
+[ PG Documentation](https://www.postgresql.org/docs/9.5/static/functions-json.html)
 
 `<@` `@>` - Does the JSON on the left or right contain the data you are looking for?
 
