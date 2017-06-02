@@ -6,7 +6,9 @@ Since we are searching on objects vs your normal primitive data types, GIN is th
 - [JSONB Example with index](https://blog.2ndquadrant.com/jsonb-type-performance-postgresql-9-4/)
 
 ## Operators and Functions
+
 ###[Documentation](https://www.postgresql.org/docs/9.5/static/functions-json.html)
+
 `<@` `@>` - Does the JSON on the left or right contain the data you are looking for?
 
 ```ruby
