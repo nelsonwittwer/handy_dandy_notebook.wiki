@@ -11,3 +11,7 @@ In order to work with a specific pod (tail, ssh, etc), first you need to get a l
 ## SSH Pod
 
 `kubectl exec -it malone-stage/malone-stage-web-asdfasdfasdf bash`
+
+## Rails C
+
+`kubectl -n malone-stage exec malone-stage-web-asdfasdfasdf -i -t /runner/init rails c
