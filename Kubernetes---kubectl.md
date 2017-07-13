@@ -6,8 +6,8 @@ In order to work with a specific pod (tail, ssh, etc), first you need to get a l
 
 ## Tail Pod
 
-`kubectl -n malone-stage log -f malone-stage-web-207153254-tvhb4`
+`kubectl -n malone-stage log -f malone-stage-web-asdfasdfasdf`
 
 ## SSH Pod
 
-`kubectl exec -it malone-stage/malone-stage-web-207153254-tvhb4 bash`
+`kubectl exec -it malone-stage/malone-stage-web-asdfasdfasdf bash`
