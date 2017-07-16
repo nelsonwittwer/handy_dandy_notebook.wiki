@@ -16,6 +16,16 @@ def module App.Auth do
 end
 ```
 
+## Router Use
+
+To use this plug for each request, you can add it to a piepline like so:
+
+```elixir
+pipeline :browser do
+  plug App.Auth, repo: App.Repo
+end
+```
+
 ## Controller Workflow
 
 If you want to insert a plug into a controller, it's as simple as this:
@@ -25,7 +35,11 @@ defmodule App.UserController do
   alias App.User
   use App.Web, :controller 
   plug :authenticate
+
+  defp authenticate do
+    # some auth
+  end
 end
 ```
 
-Now `current_user` will be assigned for your use and pleasure.
+This is similar to `before_filter` in the land of rails.
