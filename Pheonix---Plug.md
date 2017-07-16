@@ -42,4 +42,4 @@ defmodule App.UserController do
 end
 ```
 
-This is similar to `before_filter` in the land of rails.
+This is similar to `before_filter` in the land of rails. `authenticate` will be called before each controller action.
