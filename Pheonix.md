@@ -1,1 +1,2 @@
 - [Model Validations](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Pheonix-Model-Validations)
+- [Plug](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Pheonix---Plug)
