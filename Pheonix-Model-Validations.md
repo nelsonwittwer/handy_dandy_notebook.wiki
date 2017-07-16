@@ -12,5 +12,7 @@ end
 ### Cast
 The cast method will perform required field presence check of all all fields in the array of the second argument. The third argument is an array of optional fields that will be manipulated during the call.
 
+[Docs](https://hexdocs.pm/ecto/Ecto.Changeset.html#cast/3)
+
 ### Validate Length
 Obvi, this checks length of your method.
