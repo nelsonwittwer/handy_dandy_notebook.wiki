@@ -29,4 +29,3 @@ end
 ```
 
 Now `current_user` will be assigned for your use and pleasure.
-```
