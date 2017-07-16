@@ -1,4 +1,4 @@
-Plugs are a means of transforming a connection. This feels like a MiddleWare to me. It's method signature is simple: a connection and options.
+Plugs are a means of transforming a connection. This feels like a middleware to me. It's method signature is simple: a connection and options.
 
 ```elixir
 def module App.Auth do
