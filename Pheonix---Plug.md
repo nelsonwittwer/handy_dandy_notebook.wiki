@@ -14,6 +14,7 @@ def module App.Auth do
     assign(conn, :current_user, user)
   end
 end
+```
 
 ## Controller Workflow
 
