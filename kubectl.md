@@ -10,7 +10,7 @@ In order to work with a specific pod (tail, ssh, etc), first you need to get a l
 
 ## SSH Pod
 
-`kubectl exec -it malone-stage/malone-stage-web-asdfasdfasdf bash`
+`kubectl -n zuul-stage exec zuul-stage-worker-1asdfasdf-asdfasdf -i -t bash`
 
 ## Rails C
 
