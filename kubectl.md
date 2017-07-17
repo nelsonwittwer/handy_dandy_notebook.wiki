@@ -6,12 +6,12 @@ In order to work with a specific pod (tail, ssh, etc), first you need to get a l
 
 ## Tail Pod
 
-`kubectl -n malone-stage log -f malone-stage-web-asdfasdfasdf`
+`kubectl -n [container] log -f [pod]`
 
 ## SSH Pod
 
-`kubectl -n zuul-stage exec zuul-stage-worker-1asdfasdf-asdfasdf -i -t bash`
+`kubectl -n [container] exec [pod] -i -t bash`
 
 ## Rails C
 
-`kubectl -n malone-stage exec malone-stage-web-asdfasdfasdf -i -t /runner/init rails c`
+`kubectl -n [container] exec [pod] -i -t /runner/init rails c`
