@@ -19,3 +19,14 @@ Reference modules
 Implemented protocols
   Poison.Encoder, Inspect, Phoenix.HTML.Safe, Phoenix.Param, Plug.Exception, Ecto.DataType, IEx.Info, Poison.Decoder, Ecto.Queryable
 ```
+
+## Debugging
+```elixir
+require IEx;
+
+defModule Foo do
+  def foo do
+    IEx.pry
+  end
+end
+```
