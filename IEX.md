@@ -2,6 +2,11 @@
 
 That handy dandy console thing.
 
+This runs elixir and all deps.
+```elixir
+iex -S mix
+```
+
 ## Recompile FTW
 ` r(IslandsEngine.Coordinate) ` will recompile the `IslandsEngine.Coordinate` module and picks up any changes we added. Hey wow.
 
