@@ -29,3 +29,15 @@ defmodule FooBar do
   end
 end
 ```
+
+If you don't want to bring in every method of IO, you could specify the functions and/or airty of the method. For instance, this will only import puts /1:
+
+
+```elixir
+defmodule FooBar do
+  import IO, only: [puts: 1]
+  def hello do
+    puts puts "world!"
+  end
+end
+```
