@@ -4,3 +4,28 @@
 - [Structs](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Structs)
 - [IEX](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/IEX)
 - [Agents](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Agents)
+
+### Basics
+
+#### Importing Modules
+
+By default, you will need to fully say what module houses the method you are hoping to use. For instance:
+
+```elixir
+defmodule FooBar do
+  def hello do
+    puts IO.puts "world!"
+  end
+end
+```
+
+Here we have to say `IO.puts`. If we wanted to use use `puts "world"`, we could do so first my importing the IO module.
+
+```elixir
+defmodule FooBar do
+  import IO
+  def hello do
+    puts puts "world!"
+  end
+end
+```
