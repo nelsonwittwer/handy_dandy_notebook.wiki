@@ -10,4 +10,13 @@ end
   def is_leap_year(year) when rem(year, 100) == 0, do: false                                                                              
   def is_leap_year(year) when rem(year, 4) == 0, do: true                                                                                 
   def is_leap_year(year), do: false                                                                                                     end      
-```                                                                                                                               
+```     
+
+## Available Operators
+- comparison (==, !=, !==, ===, >, <, >=, <=)
+- boolean (and, or, not)
+- arithmetic (+, -, *, / )
+- binary concatenation operator (<>)
+- the in operator (as long as the right side is a range or a list
+- type check functions (is_atom/1, is_float/1, is_function/1, etc)
+- bunch of other functions (abs(function), lenght(list), tuple_size, etc)                                                                                                                          
