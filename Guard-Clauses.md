@@ -5,7 +5,9 @@ defmodule Guard do
   def first(list) when length(list) == 0, do: nil                                                                                         
   def first([head | _ ]), do: head
 end
-                                                                                                                                                                                                                                                                             defmodule Sample.Calendar do                                                                                                              
+```
+
+```elixir                                                                                                                                                                                                                                                                             defmodule Sample.Calendar do                                                                                                              
   def is_leap_year(year) when rem(year, 400) == 0, do: true                                                                               
   def is_leap_year(year) when rem(year, 100) == 0, do: false                                                                              
   def is_leap_year(year) when rem(year, 4) == 0, do: true                                                                                 
