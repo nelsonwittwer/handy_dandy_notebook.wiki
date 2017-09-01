@@ -41,3 +41,12 @@ defmodule FooBar do
   end
 end
 ```
+
+#### Importing Macros
+
+Importing macros are pretty straight forward, just throw down a require:
+
+```
+require IEx;
+```
+
