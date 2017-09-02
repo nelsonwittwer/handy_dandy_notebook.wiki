@@ -1,4 +1,8 @@
 # Structs
+
+Structs are extensions built on top of [maps](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/elixir-map) that provide compile-time checks and default values.
+
+
 ```elixir
 defmodule IslandsEngine.Coordinate do
   defstruct in_island: :none, guessed?: false
