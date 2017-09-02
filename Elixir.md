@@ -5,6 +5,7 @@
 - [IEX](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/IEX)
 - [Agents](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Agents)
 - [Guard Clauses](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Guard-Clauses)
+- [Map](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Elixir-Map)
 
 ### Basics
 
