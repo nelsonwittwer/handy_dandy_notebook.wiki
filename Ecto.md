@@ -4,6 +4,14 @@ The great persistence layer of Elixir / Phoenix.
 
 Ecto schemas are responsible for mapping Elixir values to external data sources, as well as mapping external data back into Elixir data-structures. To be thought of like the model layer of Rails.
 
+Ecto is broken into 4 different components:
+
+- Ecto.Repo. Defines repositories that are wrappers around a data store. Using it, we can insert, create, delete, and query a repo. An adapter and credentials are required to communicate with the database.
+
+- Ecto.Schema. Schemas are used to map any data source into an Elixir struct.
+- Ecto.Changeset. Changesets provide a way for developers to filter and cast external parameters, as well as a mechanism to track and validate changes before they are applied to data.
+- Ecto.Query. Provides a DSL-like SQL query for retrieving information from a repository. Queries in Ecto are secure, avoiding common problems like SQL Injection, while still being composable, allowing developers to build queries piece by piece instead of all at once.
+
 ```elixir
 mix phx.gen.schema User users name:string email:string \
 bio:string number_of_pets:integer
