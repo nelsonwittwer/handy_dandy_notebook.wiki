@@ -3,7 +3,7 @@ If a module defines a default export:
 
 ```javascript
 module "foo" {
-    export default function() { console.log("hello!") }
+  export default function() { console.log("hello!") }
 }
 ```
 
