@@ -7,6 +7,7 @@
 - [Guard Clauses](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Guard-Clauses)
 - [Map](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Elixir-Map)
 - [Comprehensions](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Comprehensions)
+- [Capture Operator](https://github.com/nelsonwittwer/handy_dandy_notebook/wiki/Elixir-Capture-Operator)
 
 ### Basics
 
