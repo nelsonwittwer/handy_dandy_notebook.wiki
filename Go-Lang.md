@@ -18,4 +18,7 @@ How do I run a process as a server?
 How do I install dependencies?
 
 ### Testing
-How do I run a test for a Go file?
+[Testing](https://golang.org/pkg/testing/)
+
+### Private Interface
+Capitalization of Functions, Types, etc, will mean that it will be exported (public). Lowercase will mean private interface
