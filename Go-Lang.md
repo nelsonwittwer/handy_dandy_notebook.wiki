@@ -9,3 +9,6 @@ How do I setup an interactive console?
 
 ### Running
 How do I run a process as a server?
+
+### Dependency Management
+How do I install dependencies?
