@@ -12,3 +12,6 @@ How do I run a process as a server?
 
 ### Dependency Management
 How do I install dependencies?
+
+### Testing
+How do I run a test for a Go file?
