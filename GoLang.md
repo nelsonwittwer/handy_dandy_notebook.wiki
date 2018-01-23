@@ -12,7 +12,12 @@ How do I setup a break point?
 How do I setup an interactive console?
 
 ### Running
-How do I run a process as a server?
+```
+go run *.go
+```
+
+What happens if I have subdirectories? Isn't there a cleaner way to run the entire package?
+
 
 ### Dependency Management
 How do I install dependencies?
