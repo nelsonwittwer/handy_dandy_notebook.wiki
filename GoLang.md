@@ -17,6 +17,7 @@ go run *.go
 ```
 
 What happens if I have subdirectories? Isn't there a cleaner way to run the entire package?
+How to setup a procfile?
 
 
 ### Dependency Management
