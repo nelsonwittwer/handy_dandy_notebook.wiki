@@ -10,8 +10,9 @@ async function helloWorld(){
 }
 
 helloWorld();
-
-Promise {<resolved>: "Hello, World!"}
+```
+```
+=> Promise {<resolved>: "Hello, World!"}
 ```
 
 Even though this function returns a non-promise 
