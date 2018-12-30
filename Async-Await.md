@@ -70,3 +70,20 @@ async function f() {
 
 f();
 ```
+
+## Error handling
+
+Since `await` resolves once a promise have resolved, you'll need to try/catch to handle errors:
+
+```javascript
+async function f() {
+
+  try {
+    let response = await fetch('http://no-such-url');
+  } catch(err) {
+    alert(err); // TypeError: failed to fetch
+  }
+}
+
+f();
+``` 
