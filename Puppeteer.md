@@ -9,6 +9,7 @@ Puppeteer allows you automate a Chromium instance to direct a browser programati
   const browser = await puppeteer.launch({
   opts:...
 });
+```
 
 Common options:
 
