@@ -11,3 +11,9 @@ docker build -t tagname .
 ```
  docker image ls
 ```
+
+#### SSH into Docker Container
+
+```
+docker exec -it <container name> /bin/bash
+```
