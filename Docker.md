@@ -17,3 +17,7 @@ docker build -t tagname .
 ```
 docker exec -it <container name> /bin/bash
 ```
+
+## Docker Compose
+
+YML file that allow you to run `docker run` for multiple containers in once place.
