@@ -1,4 +1,5 @@
-## Local Hub
+## Running locally
+
 #### Build Docker Image
 
 
@@ -16,6 +17,14 @@ docker build -t tagname .
 
 ```
 docker exec -it <container name> /bin/bash
+```
+
+#### Connect to another localhost instance
+
+A special DNS name is connected to connect to the host's localhost:
+
+```
+host.docker.internal
 ```
 
 ## Docker Compose
